@@ -1,0 +1,22 @@
+pub mod config;
+pub mod db;
+pub mod diff;
+pub mod engine;
+pub mod error;
+pub mod filter;
+pub mod gc;
+pub mod restore;
+pub mod storage;
+pub mod watcher;
+
+pub use config::{Config, FilterConfig};
+pub use crossbeam_channel;
+pub use db::{Blob, Checkpoint, CheckpointKind, Database, FileEntry, Session, StorageKind};
+pub use diff::{DiffStatus, FileDiff, MAX_DIFF_BYTES};
+pub use engine::RetraceEngine;
+pub use error::{Result, RetraceError};
+pub use filter::SmartFilter;
+pub use gc::{DEFAULT_ORPHAN_GRACE, GcReport};
+pub use restore::RestorePlan;
+pub use storage::{BlobRead, HybridStore, StoredFile};
+pub use watcher::{FsBurst, WorkspaceWatcher};

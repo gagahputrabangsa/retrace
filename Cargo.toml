@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/retrace-core",
+    "crates/retrace-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+license = "MIT OR Apache-2.0"
+description = "Instant local time-machine and surgical undo for AI coding agents"
+repository = "https://github.com/gagahputrabangsa/retrace"
+readme = "README.md"
+keywords = ["cli", "undo", "snapshot", "ai-agent", "developer-tools"]
+categories = ["command-line-utilities", "development-tools"]
+
+[profile.release]
+strip = "symbols"
